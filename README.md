@@ -20,7 +20,7 @@ Requires Linux (or WSL), `gcc` and `make`:
 
 ```bash
 sudo apt install gcc make
-git clone https://github.com/YOUR-USERNAME/assignment-2.git
+git clone https://github.com/habibahany28/assignment-2.git
 cd assignment-2
 make
 ```
